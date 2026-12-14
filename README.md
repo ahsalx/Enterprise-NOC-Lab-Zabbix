@@ -39,7 +39,7 @@ The access switch is connected to both core switches through 802.1Q trunk links 
 
 I configured EtherChannel between the two core switches to increase available bandwidth and provide link redundancy.
 
-![EtherChannel] (screenshots/ethercahnnelsummary.png)
+![EtherChannel](screenshots/ethercahnnelsummary.png)
 
 I kept the core layer simple, focusing on high-speed, low-latency Layer 2 forwarding, while leaving routing and policy enforcement to FortiGate.
 
