@@ -30,7 +30,7 @@ The LAN is divided into four main VLANs:
 | 1 | MANAGEMENT | 10.1.1.0/24 | Network management |
 | 10 | STAFF | 10.1.10.0/24 | Internal users |
 | 20 | GUESTS | 10.1.20.0/24 | Guest access |
-| 80 | SERVERS | 10.1.80.0/24 | Zabbix and DHCP/DNS |
+| 80 | SERVERS | 10.1.80.0/24 | Zabbix and DHCP |
 | 999 | UNUSED | N/A | Unused switch ports |
 
 ![Access1 VLANs and Trunks](screenshots/access1.png)
@@ -41,7 +41,7 @@ The access switch is connected to both core switches through 802.1Q trunk links 
 
 I configured EtherChannel between the two core switches to increase available bandwidth and provide link redundancy.
 
-<img src="screenshots/ethercahnnelsummary.png" alt="EtherChannel" width="600">
+![EtherChannel] (screenshots/ethercahnnelsummary.png)
 
 I kept the core layer simple, focusing on high-speed, low-latency Layer 2 forwarding, while leaving routing and policy enforcement to FortiGate.
 
@@ -134,10 +134,9 @@ All device configurations are available in the [configurations](configurations/)
 
 ## Resources
 
-- [Zabbix — SNMP Monitoring](https://www.zabbix.com/documentation/7.0/en/manual/config/items/itemtypes/snmp)
-- [Zabbix — Monitoring a Network Switch or Router](https://www.zabbix.com/documentation/7.0/en/manual/quickstart/monitor_switch)
-- [PNETLab — Official Documentation](https://www.pnetlab.com/pages/documentation)
-- [Cisco — SSH Configuration](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst2960l/software/15-2_7_e/configuration_guide/sec/b_1527e_security_2960l_cg/configuring_secure_shell.html)
-- [Cisco — SNMP Configuration](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/mgmt/management-configuration-guide/snmp-configuration.html)
-- [FortiGate — Firewall Policies](https://docs.fortinet.com/document/fortigate/7.0.4/administration-guide/660088/firewall-policies)
-- [FortiGate — Aggregation and Redundancy](https://docs.fortinet.com/document/fortigate/7.0.7/administration-guide/567758/aggregation-and-redundancy)
+- [Zabbix SNMP Monitoring](https://www.zabbix.com/documentation/7.0/en/manual/config/items/itemtypes/snmp)
+- [Zabbix Monitoring a Network Switch or Router](https://www.zabbix.com/documentation/7.0/en/manual/quickstart/monitor_switch)
+- [Cisco SSH Configuration](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst2960l/software/15-2_7_e/configuration_guide/sec/b_1527e_security_2960l_cg/configuring_secure_shell.html)
+- [Cisco SNMP Configuration](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/mgmt/management-configuration-guide/snmp-configuration.html)
+- [FortiGate Firewall Policies](https://docs.fortinet.com/document/fortigate/7.0.4/administration-guide/660088/firewall-policies)
+- [FortiGate Aggregation and Redundancy](https://docs.fortinet.com/document/fortigate/7.0.7/administration-guide/567758/aggregation-and-redundancy)
