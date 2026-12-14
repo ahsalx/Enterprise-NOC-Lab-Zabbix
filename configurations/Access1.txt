@@ -1,0 +1,124 @@
+
+! Last configuration change at 18:32:12 UTC Mon Dec 14 2026 by admin
+!
+version 15.2
+service timestamps debug datetime msec
+service timestamps log datetime msec
+service password-encryption
+service compress-config
+!
+hostname Access1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+enable secret 5 $1$JZr0$joYBOggYUKi.fwN2biejz.
+!
+username admin secret 5 $1$fy56$BTWyGKPPseBV0DH3aNBEG.
+no aaa new-model
+!
+!
+!
+!
+!
+no ip routing
+!
+!
+!
+ip domain-name cisco
+no ip cef
+no ipv6 cef
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Ethernet0/0
+ switchport trunk allowed vlan 1,10,20
+ switchport trunk encapsulation dot1q
+ switchport mode access
+!
+interface Ethernet0/1
+ switchport access vlan 999
+ switchport trunk allowed vlan 1,10,20,80
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ shutdown
+!
+interface Ethernet0/2
+ switchport access vlan 999
+ switchport trunk allowed vlan 1,10,20,80
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface Ethernet0/3
+ switchport access vlan 80
+ switchport mode access
+ spanning-tree portfast edge
+!
+interface Ethernet1/0
+ switchport access vlan 80
+ switchport mode access
+ spanning-tree portfast edge
+!
+interface Ethernet1/1
+ switchport access vlan 10
+ switchport mode access
+!
+interface Ethernet1/2
+ switchport access vlan 20
+ switchport mode access
+!
+interface Ethernet1/3
+ switchport access vlan 999
+ switchport mode access
+!
+interface Vlan1
+ ip address 10.1.1.1 255.255.255.0
+ no ip route-cache
+!
+ip default-gateway 10.1.1.254
+ip forward-protocol nd
+!
+ip http server
+!
+ip ssh version 2
+ip ssh server algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+ip ssh client algorithm encryption aes128-ctr aes192-ctr aes256-ctr
+!
+!
+!
+!
+snmp-server community mylab RO
+snmp-server community Zabbix RO
+!
+control-plane
+!
+!
+line con 0
+ logging synchronous
+ login local
+line aux 0
+line vty 0 4
+ login local
+ transport input ssh
+!
+!
+!
+end
