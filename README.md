@@ -1,3 +1,5 @@
+# Enterprise Network Infrastructure & NOC Monitoring with Zabbix
+
 What happens when a network link goes down? How do we detect a network failure without manually checking every device?
 
 In this lab, I built a network from scratch in PNETLab, with Cisco switches, a FortiGate firewall and a centralized DHCP server.
