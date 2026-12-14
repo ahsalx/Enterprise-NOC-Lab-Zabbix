@@ -77,11 +77,10 @@ I configured NAT/PAT to allow internal devices to communicate with external netw
 
 Technitium is my centralized DHCP server. I configured DHCP relay on FortiGate to allow clients in different VLANs to automatically obtain their IP addresses.
 
-![Technitium DHCP](screenshots/technituim/dhcp.png)
-
-**PC1 and PC2 — DHCP address allocation**
+**PC1 and PC2 DHCP address allocation**
 
 ![DHCP Address Allocation](screenshots/dhcpallocation.png)
+![Technitium DHCP](screenshots/technituim/dhcp.png)
 
 ### Firewall Policies
 
