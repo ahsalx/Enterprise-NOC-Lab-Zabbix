@@ -33,7 +33,7 @@ The LAN is divided into four main VLANs:
 | 80 | SERVERS | 10.1.80.0/24 | Zabbix and DHCP |
 | 999 | UNUSED | N/A | Unused switch ports |
 
-![Access1 VLANs and Trunks](screenshots/access1.png)
+![Access1 VLANs and Trunks](screenshots/access1core2.png)
 
 From a security standpoint, I assigned all unused switch ports to VLAN 999 instead of leaving them in the default VLAN.
 
@@ -41,7 +41,7 @@ The access switch is connected to both core switches through 802.1Q trunk links 
 
 I configured EtherChannel between the two core switches to increase available bandwidth and provide link redundancy.
 
-![EtherChannel](screenshots/ethercahnnelsummary.png)
+![EtherChannel] (screenshots/ethercahnnelsummary.png)
 
 I kept the core layer simple, focusing on high-speed, low-latency Layer 2 forwarding, while leaving routing and policy enforcement to FortiGate.
 
@@ -105,7 +105,7 @@ But what is actually important to monitor in a network?
 
 Users frequently connect and disconnect their devices from access switches. Monitoring every user-facing port for link-down events would generate unnecessary alerts.
 
-Instead, I configured a dashboard focused on monitoring critical infrastructure:
+Instead, I configured a dashboard focused on monitoring critical infrastructure, particularly the core switches, the FortiGate firewall and the servers.
 
 ![Zabbix Dashboard](screenshots/zabbix/dashboard.png)
 
@@ -113,9 +113,9 @@ Instead, I configured a dashboard focused on monitoring critical infrastructure:
 
 To verify that monitoring works correctly, I simulated three network failures:
 
-- FortiGate port3 down.
+- FortiGate port3 down, resulting in loss of WAN connectivity.
 - Core1 Ethernet0/3 down.
-- Technitium server unreachable.
+- Technitium server down.
 
 All three problems were successfully detected by Zabbix.
 
