@@ -57,7 +57,7 @@ Default gateway: `10.1.1.254` (FortiGate)
 
 I configured SSHv2 to manage my devices remotely.
 
-Below is an example of a successful SSH connection to Accees1 and Core2 from my physical cmd.
+Below is an example of a successful SSH connection to Accees1 and Core2 from my physical machine using Windows Command Prompt (CMD).
 
 ![SSH Remote Access](screenshots/ssh1.png)
 
