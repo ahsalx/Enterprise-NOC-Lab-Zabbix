@@ -80,6 +80,7 @@ Technitium is my centralized DHCP server. I configured DHCP relay on FortiGate t
 **PC1 and PC2 DHCP address allocation**
 
 ![DHCP Address Allocation](screenshots/dhcpallocation.png)
+
 ![Technitium DHCP](screenshots/technituim/dhcp.png)
 
 ### Firewall Policies
