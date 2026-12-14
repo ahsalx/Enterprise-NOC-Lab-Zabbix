@@ -8,16 +8,7 @@ Once the network was up and running, I integrated Zabbix to monitor the infrastr
 
 ## Technologies Implemented
 
-- VLANs and 802.1Q trunking
-- EtherChannel
-- Inter-VLAN routing
-- FortiGate redundant interfaces
-- NAT/PAT and firewall policies
-- SSHv2
-- DHCP relay
-- Technitium DHCP and DNS
-- SNMP and ICMP
-- Zabbix 7.0
+VLANs and 802.1Q trunking, EtherChannel, Inter-VLAN routing, FortiGate redundant interfaces, NAT/PAT and firewall policies, SSHv2, DHCP relay, Technitium DHCP and DNS, SNMP and ICMP, Zabbix 7.0.
 
 ## Inside the LAN (Layer 2)
 
