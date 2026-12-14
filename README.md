@@ -78,7 +78,7 @@ Technitium is my centralized DHCP server. I configured DHCP relay on FortiGate t
 
 ### Firewall Policies
 
-i allowed only the traffic required i need for each network 
+I allowed only the required traffic for each network
 
 - **Management:** Full access to the server network.
 - **Staff (VLAN 10):** External network access through NAT/PAT, but no direct access to other VLANs.
