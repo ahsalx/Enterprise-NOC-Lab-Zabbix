@@ -1,4 +1,4 @@
-# Enterprise Network Infrastructure & NOC Monitoring with Zabbix
+# Enterprise NOC Lab with Zabbix in PNETLab
 
 What happens when a network link goes down? How do we detect a network failure without manually checking every device?
 
